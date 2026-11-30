@@ -37,12 +37,12 @@
     <message>
         <location filename="../wingmenuconfiguration.ui" line="99"/>
         <source>Menu file</source>
-        <translation>Izvēlnes fails</translation>
+        <translation>Izvēlnes datne</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.ui" line="105"/>
         <source>File:</source>
-        <translation>Fails:</translation>
+        <translation>Datne:</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.ui" line="128"/>
@@ -52,12 +52,12 @@
     <message>
         <location filename="../wingmenuconfiguration.ui" line="144"/>
         <source>Keyboard Shortcut</source>
-        <translation>Īsinājumtaustiņš</translation>
+        <translation>Saīsne</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.ui" line="163"/>
         <source>Click the button to record shortcut:</source>
-        <translation>Noklikšķiniet uz pogas, lai ierakstītu īsinājumtaustiņu:</translation>
+        <translation>Noklikšķiniet uz pogas, lai ierakstītu saīsni:</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.ui" line="191"/>
@@ -142,12 +142,12 @@
     <message>
         <location filename="../wingmenuconfiguration.ui" line="334"/>
         <source>Load from menu file</source>
-        <translation>Ielādēt no izvēlnes faila</translation>
+        <translation>Ielādēt no izvēlnes datnes</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.ui" line="341"/>
         <source>Add .desktop file</source>
-        <translation>Pievienot .desktop failu</translation>
+        <translation>Pievienot .desktop datni</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.ui" line="364"/>
@@ -187,7 +187,7 @@
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="62"/>
         <source>Choose Icon File</source>
-        <translation>Izvēlieties ikonas failu</translation>
+        <translation>Izvēlieties ikonas datni</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="64"/>
@@ -197,7 +197,7 @@
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="160"/>
         <source>Choose Desktop File</source>
-        <translation>Izvēlieties .desktop failu</translation>
+        <translation>Izvēlieties .desktop datni</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="187"/>
@@ -248,22 +248,22 @@
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="40"/>
         <source>Files are stored in: %1</source>
-        <translation>Faili tiek glabāti: %1</translation>
+        <translation>Datnes tiek glabātas: %1</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="162"/>
         <source>All files (*)</source>
-        <translation>Visi faili (*)</translation>
+        <translation>Visas datnes (*)</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="170"/>
         <source>Invalid desktop file</source>
-        <translation>Nederīgs .desktop fails</translation>
+        <translation>Nederīga .desktop datne</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="170"/>
         <source>Selected file: %1 is invalid.</source>
-        <translation>Atlasītais fails %1 nav derīgs.</translation>
+        <translation>Atlasītā datne %1 nav derīgs.</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="271"/>
@@ -278,12 +278,12 @@
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="327"/>
         <source>Choose Menu File</source>
-        <translation>Izvēlieties izvēlnes failu</translation>
+        <translation>Izvēlieties izvēlnes datni</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="329"/>
         <source>Menu files (*.menu)</source>
-        <translation>Izvēlnes faili (*.menu)</translation>
+        <translation>Izvēlnes datnes (*.menu)</translation>
     </message>
     <message>
         <location filename="../wingmenuconfiguration.cpp" line="358"/>
@@ -376,7 +376,7 @@ no izlases?
         <location filename="../wingmenuwidget.cpp" line="524"/>
         <source>A file with the same name already exists.
 Do you want to overwrite it?</source>
-        <translation>Fails ar tādu pašu nosaukumu jau pastāv.
+        <translation>Datne ar tādu pašu nosaukumu jau pastāv.
 Vai vēlaties to pārrakstīt?</translation>
     </message>
     <message>
@@ -387,7 +387,7 @@ Vai vēlaties to pārrakstīt?</translation>
     <message>
         <location filename="../wingmenuwidget.cpp" line="529"/>
         <source>The file cannot be overwritten.</source>
-        <translation>Failu nevar pārrakstīt.</translation>
+        <translation>Datni nevar pārrakstīt.</translation>
     </message>
     <message>
         <location filename="../wingmenuwidget.cpp" line="534"/>
@@ -417,7 +417,7 @@ Vai vēlaties to pārrakstīt?</translation>
     <message>
         <location filename="../wingmenuwidget.cpp" line="852"/>
         <source>File</source>
-        <translation>Fails</translation>
+        <translation>Datne</translation>
     </message>
     <message>
         <location filename="../wingmenuwidget.cpp" line="853"/>
@@ -437,7 +437,7 @@ Vai vēlaties to pārrakstīt?</translation>
     <message>
         <location filename="../wingmenuwidget.cpp" line="1043"/>
         <source>%1 is not a valid .desktop file</source>
-        <translation>%1 nav derīgs .desktop fails</translation>
+        <translation>%1 nav derīga .desktop datne</translation>
     </message>
 </context>
 </TS>
