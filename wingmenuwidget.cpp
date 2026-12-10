@@ -600,6 +600,11 @@ void WingMenuWidget::buildMenu()
     }
 
     // Favorites
+    if (mFavoritesList.count() == 0) {
+    	mFavoritesInfo->show();
+    } else {
+     	mFavoritesInfo->hide();
+    }
     QIcon favIcon = XdgIcon::fromTheme(QSL("favorites"), (XdgIcon::fromTheme(QSL("applications-other")), XdgIcon::defaultApplicationIcon()));
     addCategoryButton(favIcon, tr("Favorites"), QSL("Favorites"));
     for (const QString& fav : std::as_const(mFavoritesList)) {
